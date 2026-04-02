@@ -1,0 +1,9 @@
+/* src/app/employee/add-department.component.css */
+input, textarea {
+  display: block;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+button {
+  padding: 5px 10px;
+}

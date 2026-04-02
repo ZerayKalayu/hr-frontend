@@ -1,0 +1,23 @@
+/* Wrap table nicely */
+.table-container {
+  max-width: 800px;   /* Table won’t exceed this width */
+  margin: 20px auto;  /* Center horizontally and add top/bottom spacing */
+  padding: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;          /* Table still fills container */
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f0f0f0;
+}

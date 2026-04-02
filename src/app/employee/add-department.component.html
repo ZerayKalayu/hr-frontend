@@ -1,0 +1,16 @@
+<form [formGroup]="departmentForm" (ngSubmit)="onSubmit()">
+  <label>Department Code:</label>
+  <input formControlName="departmentCode" placeholder="Enter code" />
+
+  <label>Department Name:</label>
+  <input formControlName="departmentName" placeholder="Enter name" />
+
+  <label>Description:</label>
+  <textarea formControlName="description" placeholder="Enter description"></textarea>
+
+  <button type="submit" [disabled]="departmentForm.invalid">
+    Add Department
+  </button>
+</form>
+
+<p>{{ message }}</p>
